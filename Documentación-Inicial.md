@@ -1,3 +1,5 @@
+# Descripción del proyecto #
+
 El proyecto que hemos elegido trata de recoger datos automáticamente de algún equipo deportivo y realizar algún tipo de análisis estadístico sobre ellos. El motivo de la elección de este proyecto es porque a todos los miembros del grupo nos interesa todo lo relacionado con el deporte y el análisis estadistico.
 
 El PaaS que hemos elegido para el proyecto es Google App Engine.
