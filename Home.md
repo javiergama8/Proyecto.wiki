@@ -5,8 +5,9 @@
 + [Integrantes del grupo](https://github.com/javiergama8/Proyecto/wiki/Integrantes-del-grupo)
 + [Documentación inicial](https://github.com/javiergama8/Proyecto/wiki/Documentaci%C3%B3n-Inicial)
 + [Desde donde partimos nosotros](https://github.com/javiergama8/Proyecto/wiki/Desde-donde-partimos-nosotros)
-+ [Nuestro objetivo]()
++ [Nuestro objetivo](https://github.com/javiergama8/Proyecto/wiki/Nuestro-objetivo)
 
 ## Scrapeando la Web
 
 + [¿Qué es "scrapear" la web?](https://github.com/javiergama8/Proyecto/wiki/%C2%BFQu%C3%A9-es-scrapear-la-web%3F)
+
