@@ -12,7 +12,7 @@ En un principio nosotros habíamos decidido utilizar para el proyecto el Pass *G
 + Google App Engine  permite aplicaciones desarrolladas en Python. Además incluye varias API y herramientas para el desarrollo, así como una API de modelado de datos detallado, un marco de aplicaciones web fácil de utilizar.
 + Django también está soportado.
 
- Pero tras haber estado en contacto con Incho Cordero y haber realizado una larga entrevista con él, hemos decido cambiar nuestra visión sobre el proyecto.
+Pero tras haber estado en contacto con Incho Cordero y haber realizado una larga entrevista con él, hemos decido cambiar nuestra visión sobre el proyecto.
 
 En dicha entrevista Incho nos dió a conocer todas las necesidades del proyecto, y en general se trata de un proyecto grande, donde el principal objetivo es “Scraprear la web”.
 
