@@ -31,3 +31,7 @@
 + [¿Qué es WordPress?](https://github.com/javiergama8/Proyecto/wiki/%C2%BFQu%C3%A9-es-WordPress%3F)
 
 + [¿Qué tenemos que hacer con WordPress?](https://github.com/javiergama8/Proyecto/wiki/%C2%BFQu%C3%A9-tenemos-que-hacer-con-WordPress%3F)
+
+## Debootstrap
+
++ [Creación y uso de Debootstrap](https://github.com/javiergama8/Proyecto/blob/master/documentacion3.md)
