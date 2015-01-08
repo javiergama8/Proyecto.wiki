@@ -1,2 +1,5 @@
 # Desde donde partimos nosotros
 
+Actualmente Incho cuenta con una web diseñada por él mismo donde le gustaría representar miles de datos deportivos de manera que se entiendan y atraigan a sus lectores. Esta web ha sido diseñada con WordPress alojado en un servidor de Incho y a partir del cual quiere representar los datos mediante un plugin que nosotros deberemos crear, de tal forma que se representen los datos eficienteme. Además, Incho utiliza multitud de fuentes deportivas y realiza el scrapeo de todos los datos mediante las utilidades y las hojas de cálculo de **Google Drive**. El problema reside en que se almacenen los datos adecuadamente en dichas hojas de cálculo y sean perfectamente representados mediante un plugin que diseñaremos.
+
+Esta recogida de datos ahorraría una grandísima cantidad de trabajo y de tiempo a los periodistas que se dedican a ésto y además no sería solamente para datos deportivos, sino para cualquier tipo de datos sobre economía, política, etc... 
