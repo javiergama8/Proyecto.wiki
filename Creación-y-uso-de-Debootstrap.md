@@ -15,7 +15,7 @@ apt-get install debootstrap
 
 ###Creacción de la jaula
 
-Creamos una nueva jaula en el directorio /home/jaulas/trusty/
+Creamos una nueva jaula en el directorio **/home/jaulas/trusty/**
 
 Para ello ejecutamos:
 ~~~
@@ -36,14 +36,14 @@ sudo chroot /home/jaulas/trusty
 
 ###Montar el sistema de ficheros
 
-Montamos el sistema de ficheros /proc para que la máquina funcione correctamente. Para ello ejecutamos:
+Montamos el sistema de ficheros **/proc** para que la máquina funcione correctamente. Para ello ejecutamos:
 ~~~
 mount -t proc proc /proc
 ~~~
 
 ###Configuración Locale
 
-Configuramos el Locale para evitar que nos dé errores:
+Configuramos el **Locale** para evitar que nos dé errores:
 ~~~
 apt-get install language-pack-es
 ~~~
