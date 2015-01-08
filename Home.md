@@ -32,6 +32,8 @@
 
 + [¿Qué tenemos que hacer con WordPress?](https://github.com/javiergama8/Proyecto/wiki/%C2%BFQu%C3%A9-tenemos-que-hacer-con-WordPress%3F)
 
++ [Plugin para WordPress](https://github.com/javiergama8/Proyecto/wiki/Plugins-WordPress)
+
 ## Debootstrap
 
 + [Creación y uso de Debootstrap](https://github.com/javiergama8/Proyecto/wiki/Creaci%C3%B3n-y-uso-de-Debootstrap)
