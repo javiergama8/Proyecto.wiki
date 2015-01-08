@@ -3,9 +3,13 @@
 ## Inicio
 
 + [Integrantes del grupo](https://github.com/javiergama8/Proyecto/wiki/Integrantes-del-grupo)
+
 + [Documentación inicial](https://github.com/javiergama8/Proyecto/wiki/Documentaci%C3%B3n-Inicial)
+
 + [Compartición de archivos](https://github.com/javiergama8/Proyecto/wiki/Compartici%C3%B3n-de-archivos)
+
 + [Desde donde partimos nosotros](https://github.com/javiergama8/Proyecto/wiki/Desde-donde-partimos-nosotros)
+
 + [Nuestro objetivo](https://github.com/javiergama8/Proyecto/wiki/Nuestro-objetivo)
 
 ## Scrapeando la Web
@@ -16,6 +20,7 @@
 ## OpenShift
 
 + [¿Qué es Openshift?](https://github.com/javiergama8/Proyecto/wiki/%C2%BFQu%C3%A9-es-Openshift%3F)
+
 + [¿Por qué hemos elegido Openshift?](https://github.com/javiergama8/Proyecto/wiki/%C2%BFPor-qu%C3%A9-hemos-elegido-Openshift%3F)
 
 + [DESPLIEGUE EN OPENSHIFT](https://github.com/javiergama8/Proyecto/wiki/Despliegue-en-Openshift) 
@@ -23,4 +28,5 @@
 ## WordPress
 
 + [¿Qué es WordPress?](https://github.com/javiergama8/Proyecto/wiki/%C2%BFQu%C3%A9-es-WordPress%3F)
+
 + [¿Qué tenemos que hacer con WordPress?](https://github.com/javiergama8/Proyecto/wiki/%C2%BFQu%C3%A9-tenemos-que-hacer-con-WordPress%3F)
