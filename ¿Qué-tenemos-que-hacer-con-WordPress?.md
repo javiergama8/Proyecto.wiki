@@ -1,0 +1,3 @@
+# ¿Qué tenemos que hacer con WordPress?
+
+**Incho Cordero** ha realizado su página usando **WordPress** y lo que necesita de nosotros es que mediante el uso de algún **Script** o **Plugin** podamos representar de la manera más eficiente los datos que habremos "scrapeado" anteriormente. Pero lo difícil no es realizar tal representación estadística, si no que lo complicado de todo esto es que al "scrapear" los datos, estos se almacenen en la mejor condición posible para posterior uso. 
