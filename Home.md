@@ -34,4 +34,4 @@
 
 ## Debootstrap
 
-+ [Creación y uso de Debootstrap](https://github.com/javiergama8/Proyecto/blob/master/documentacion3.md)
++ [Creación y uso de Debootstrap](https://github.com/javiergama8/Proyecto/wiki/Creaci%C3%B3n-y-uso-de-Debootstrap)
