@@ -4,7 +4,7 @@
 
 + [Integrantes del grupo](https://github.com/javiergama8/Proyecto/wiki/Integrantes-del-grupo)
 + [Documentación inicial](https://github.com/javiergama8/Proyecto/wiki/Documentaci%C3%B3n-Inicial)
-+ [Desde donde partimos nosotros]()
++ [Desde donde partimos nosotros](https://github.com/javiergama8/Proyecto/wiki/Desde-donde-partimos-nosotros)
 + [Nuestro objetivo]()
 
 ## Scrapeando la Web
