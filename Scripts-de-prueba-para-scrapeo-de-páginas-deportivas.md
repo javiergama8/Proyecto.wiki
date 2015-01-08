@@ -8,6 +8,7 @@ También hemos utilizado el modulo **csv** de python para crear archivos csv (ya
 A continuación se muestran los tres script de prueba y sus correspondientes ficheros "csv" generados que hemos realizado:
 
 ### Script 1
+Este script scrapea de la página http://www.marca.com/futbol/primera/clasificacion.html?cid=MENUDES3601&s_kw=futbol_liga-bbva_clasificacion la clasificación de primera división.
 ~~~
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-
@@ -70,7 +71,9 @@ Posicion,Equipo,P.J.,P.G.,P.E.,P.P.,G.F.,G.C.,Ptos
 20,Elche,16,2,4,10,13,32,10
 ~~~~
 
-### Script 2
+### Script 3
+
+Este script scrapea de la página http://www.resultados-futbol.com/estadisticas/Granada los goleadores del Granada C.F
 ~~~
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-
@@ -113,3 +116,69 @@ J. Babin,1
 Fran Rico,1
 R. Rochina,1
 ~~~
+
+### Script 3
+Este script scrapea algunas estadísticas de los jugadores del granada cf b de la página: http://www.resultados-futbol.com/Granada-B
+~~~
+#!/usr/bin/env python
+# -*- coding: utf-8 -*-
+import requests
+from bs4 import BeautifulSoup
+import csv
+c = csv.writer(open("plantillagranadab.csv", "wb"))
+
+url = "http://www.resultados-futbol.com/Granada-B"
+r = requests.get(url)
+soup = BeautifulSoup(r.content)
+
+table = soup.find("table","sdata_table")
+
+cabecera = ["Jugador","Goles","Tarjetas Rojas","Tarjetas Amarillas"]
+c.writerow(cabecera)
+tbody = table.find("tbody")
+
+
+trs = tbody.findAll("tr",itemprop="employee")
+for tr in trs:
+	lista = []
+	nombre = tr.find("span",itemprop="name")
+	lista.append(nombre.string.encode('utf8'))
+
+	datos = tr.findAll("td","dat")
+	datos2 = datos[2:]
+	
+	for i in datos2:
+		lista.append(i.string.encode('utf8'))
+	c.writerow(lista)
+~~~
+Salida del fichero csv generado:
+~~~
+Jugador,Goles,Tarjetas Rojas,Tarjetas Amarillas
+Dimitrievski,-,-,3
+Cristian,-,1,-
+C. Alaminos,-,-,-
+Álex Carmona,-,1,5
+Fran Morante,-,-,9
+Djalo M.,-,-,4
+Medina,-,-,2
+Luis Lozano,-,-,-
+S. Marreh,-,1,4
+G. Corozo,-,1,3
+Sergio Martín,-,-,2
+R. Boateng,2,-,5
+C. Bravo,7,2,7
+Adolfo Olmedo,-,-,-
+K. Mercado,-,2,3
+Nico,-,-,1
+C. Aboagye,1,-,1
+Sergio Peña,-,-,2
+Uche,1,2,5
+Valbert Robert,-,-,-
+Luizinho,-,-,-
+Cuero,8,-,-
+D. Machís,2,-,1
+Jafar,1,-,-
+Canillas,-,-,-
+M. Ramírez,-,-,-
+Success,-,-,1
+~~~ 
