@@ -20,4 +20,5 @@
 
 ## WordPress
 
-+ [¿Qué es WordPress?]()
++ [¿Qué es WordPress?](https://github.com/javiergama8/Proyecto/wiki/%C2%BFQu%C3%A9-es-WordPress%3F)
++ [¿Qué tenemos que hacer con WordPress?]()
