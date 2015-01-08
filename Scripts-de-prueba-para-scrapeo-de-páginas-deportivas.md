@@ -71,7 +71,7 @@ Posicion,Equipo,P.J.,P.G.,P.E.,P.P.,G.F.,G.C.,Ptos
 20,Elche,16,2,4,10,13,32,10
 ~~~~
 
-### Script 3
+### Script 2
 
 Este script scrapea de la página http://www.resultados-futbol.com/estadisticas/Granada los goleadores del Granada C.F
 ~~~
